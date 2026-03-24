@@ -1,0 +1,1 @@
+Esta práctica tiene como objetivo configurar un entorno de desarrollo local, realizar cambios, manejo de ramas y sincronizacion de repositorio en Git a traves de terminal.
